@@ -5,7 +5,9 @@ A real-time people counting application using YOLOv8 and OpenCV.
 ## 🚀 Features
 
 · Real-time person detection via webcam.
+
 · Displays the total number of people on the screen.
+
 · Lightweight and fast inference using YOLOv8n.
 
 ## 🛠️ Prerequisites
